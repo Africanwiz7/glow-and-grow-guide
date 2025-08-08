@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Glow & Grow</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="base.css" />
+</head>
+<body>
+  <header>
+    <h1>Glow & Grow</h1>
+    <p>Because your skin and your goals both deserve to shine ✨</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#toolkit">Toolkit</a>
+  </nav>
+
+  <div class="container" id="home">
+    <h2>My Glow & Grow Journey</h2>
+    <div class="card">
+      <h3>🌿 Skincare Story</h3>
+      <p>I’ve struggled with hormonal acne for years — a mix of dry and oily skin. But with budget-friendly, simple ingredients like turmeric, rose water, and aloe, I found routines that helped me heal.</p>
+    </div>
+    <div class="card">
+      <h3>📚 Growth & Goals</h3>
+      <p>As a student and content creator, I’m learning to balance studying, creating YouTube content, and pursuing certifications like Oracle. This space is a reflection of everything that’s helped me glow from the inside out.</p>
+    </div>
+    <div class="card">
+      <h3>💡 Glow Tip of the Day</h3>
+      <p id="glowTip"></p>
+      <button onclick="generateTip()">✨ New Tip</button>
+    </div>
+  </div>
+
+  <div class="container" id="toolkit">
+    <h2>The Toolkit</h2>
+    <div class="card">
+      <h3>🧴 Skincare Tools</h3>
+      <ul>
+        <li>DIY Mask: Turmeric + Rose Water</li>
+        <li>Aloe + Rice Toner</li>
+        <li>Printable Routine: <a href="#">Download PDF</a></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>📈 Growth Resources</h3>
+      <ul>
+        <li>My YouTube Automation Guide</li>
+        <li>Budget Planner Printable</li>
+        <li>Free Course List</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>🎵 Healing Playlist</h3>
+      <p>Check out my <a href="https://open.spotify.com" target="_blank">Spotify self-love playlist</a> (No Beyoncé, promise 😉).</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>Created with love for the FNB Passion Project ❤️</p>
+  </footer>
+
+  <script>
+    const tips = [
+      "Drink water before your skincare routine.",
+      "Plan your goals monthly — even 1% progress counts.",
+      "Use sunscreen daily, even indoors!",
+      "Small steps = big wins.",
+      "Your glow starts from the inside."
+    ];
+
+    function generateTip() {
+      const randomTip = tips[Math.floor(Math.random() * tips.length)];
+      document.getElementById("glowTip").textContent = randomTip;
+    }
+
+    generateTip();
+  </script>
+</body>
+</html>
